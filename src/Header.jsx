@@ -4,12 +4,12 @@ function Header(){
     return(
     <header>
         <h1>im Eman!</h1>
-        <nav>
-            <ul>
-                <li>home </li>
-                <li>projects</li>
-                <li></li>
-                <li>4</li>
+        <nav >
+            <ul className="nav-bar">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contacts</a></li>
             </ul>
         </nav>
     </header>
